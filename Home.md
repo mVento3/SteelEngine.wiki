@@ -1,3 +1,3 @@
 Welcome to the SteelEngine wiki!
 
-**The engine is still WIP and at early development stage, keep this in mind.**
+**The engine is still WIP and in early development stage, keep this in mind.**
