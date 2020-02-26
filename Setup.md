@@ -12,7 +12,7 @@
 
 ## Building the engine
 1. Clone the repository with submodules
-2. Download and install/extract the dependencies that you do not have(if you have already installed some of them, just replace them in _bin/config.json_):
+2. Download and install/extract the dependencies that you do not have(if you have already installed some of them, just replace them in _bin/config.json_. **If you change Vulkan, SDL or GLEW path, remember about imgui config inside _external_**):
     * [SDL2](https://www.libsdl.org/download-2.0.php) - extract to _external/SDL2-2.0.9_ and copy _SDL2.dll_ to _bin_
     * [LunarG Vulkan SDK](https://vulkan.lunarg.com/sdk/home) - install to _external/Vulkan_
     * [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/) - extract to _external/glew-2.1.0_
