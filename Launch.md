@@ -5,3 +5,5 @@ Before you launch the engine you need to specify the location of your projects. 
 While launching engine you can specify following options:
 * **ed** - if you want to reloading engine only
 * **gd** - if you want to reloading project only
+
+example: Engine.exe -gd
