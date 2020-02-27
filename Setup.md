@@ -1,16 +1,16 @@
-## Requirements
+### Requirements
 * Visual Studio Code
 * Python 3.7
 * Compiling tools like MSVC, g++, clang
 * CMake
 
-## Dependencies
+### Dependencies
 * SDL2
 * LunarG Vulkan SDK
 * GLEW
 * Python 3.7
 
-## Building the engine
+### Building the engine
 1. Clone the repository with submodules
 2. Download and install/extract the dependencies that you do not have(if you have already installed some of them, just replace them in _bin/config.json_. **If you change Vulkan, SDL or GLEW path, remember about imgui config inside _external_**):
     * [SDL2](https://www.libsdl.org/download-2.0.php) - extract to _external/SDL2-2.0.9_ and copy _SDL2.dll_ to _bin_
